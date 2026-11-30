@@ -1,6 +1,7 @@
 // Static restaurant coordinates from public branch and building listings.
 // No live geocoding and no visitor location is sent to a server.
 const restaurantLocations={
+ "harebare":{"latitude":34.667731,"longitude":135.503696,"name":"스시 하레바레","source":"https://map.yahoo.co.jp/v3/place/XEP55IuhcNE"},
  "tententen":{"latitude":35.007535,"longitude":135.771017,"name":"텐텐텐 폰토초점","source":"https://map.yahoo.co.jp/v3/place/-ryG1K1E5ro"},
 "walderBakery":{"latitude":35.006775,"longitude":135.765854,"name":"발더 베이커리","source":"https://tabelog.com/kyoto/A2601/A260201/26004637/"},"fumiyaHonten":{"latitude":35.005508,"longitude":135.763458,"name":"후미야 본점","source":"https://tabelog.com/kyoto/A2601/A260201/26017337/"},
   "tamagoSakika": {"latitude":35.007589,"longitude":135.770577,"name":"타마고가 사키카 토리가 사키카","source":"https://tamago-ga-sakika.owst.jp/"},
