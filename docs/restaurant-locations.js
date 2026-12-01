@@ -1,6 +1,7 @@
 // Static restaurant coordinates from public branch and building listings.
 // No live geocoding and no visitor location is sent to a server.
 const restaurantLocations={
+ "maedaSuguru":{"latitude":34.666232,"longitude":135.505213,"name":"규메시 마에다 스구루","source":"https://map.yahoo.co.jp/v3/place/SPt7syJ0dmw"},
  "chitoseBekkan":{"latitude":34.664851,"longitude":135.503749,"name":"치토세 별관 · 난바 그랜드 가게쓰 1층","source":"https://www.chitose-nikusui.com/chitose/bekkan.html"},
  "harebare":{"latitude":34.667731,"longitude":135.503696,"name":"스시 하레바레","source":"https://map.yahoo.co.jp/v3/place/XEP55IuhcNE"},
  "tententen":{"latitude":35.007535,"longitude":135.771017,"name":"텐텐텐 폰토초점","source":"https://map.yahoo.co.jp/v3/place/-ryG1K1E5ro"},
